@@ -28,11 +28,11 @@ The group is not responsible for the medical competency of the application.
 
 # 2 Project organisation
 ## 2.1 Development team
-*PM 
+* PM 
 Heidi Poels
-*Senior developer 
+* Senior developer 
 Dmitry Marokhonov
-*Developers:
+* Developers:
 Petri Kreus
 Petra Noppari
 Essi Tuominen

@@ -1,11 +1,14 @@
 # Game overview 
 ## 1.1 Game concept
 The game is an activation game for children/youth. The player will play on a big touch screen TV taking care of animals to receive positive feedback. The game is set in a 3D world.
+
 ##1.2 Genre
 The game genre is partly an idle game and partly a simulation game. Idle game in- volves minimal activity from the player as the focus is to invoke and activate positive encouragement in the user.
 The game is partially also a simulation game in the sense that the player simulates real world activities e.g. feeding animals.
+
 ##1.3 Target audience
 Target audience are children visiting TAYS.
+
 ##1.4 Game flow summary
 The player moves by scrolling the environment and touching the animals: tracking shot in and out of the screen. By touching the animals, the user gets a close view of the ani- mals, and the tracking shot moves into the frame.
 ##1.5 Look and feel

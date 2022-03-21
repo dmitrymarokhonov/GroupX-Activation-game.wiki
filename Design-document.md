@@ -40,7 +40,7 @@ There is an option to limit the playing time before starting a new game session.
 The game can be played again by the play button in the loading screen. Game world is saved automatically after every playing session.
 ## 2.5 Cheats and easter eggs
 Possible easter eggs could be gifts falling from the sky into random positions. The items in the gifts could be a balloon that the player can set free or carry around.
-#3 Story, setting and character 
+# 3 Story, setting and character 
 ## 3.1 Story and narrative
 The animals need taking care of. No extensive back story.
 ## 3.2 Game world

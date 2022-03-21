@@ -17,9 +17,9 @@ The visual style is stylized, non-realistic, cartoon-like 3D.
 The game is a relaxed activation game that attempts to avoid emotionally challenging content and competition against other users. Hence, the only game progression is to reinforce positive feedback and reward whenever the user takes care of the roaming free animals on the set. The animals in return show their gratitude towards the player by giving a gift to the player e.g. food. The game ends as the evening progresses back to transition screen, tracking shot leaving the set up back to loading screen.
 ### 2.1.2 Mission/challenge structure
 Only challenge for the user is to keep the animals happy and content via positive encouragement.
-### 2.1.4 Objectives
+### 2.1.3 Objectives
 Objectives are to mind the animals and keep them content, and keep the player motivated throughout the game to continue.
-### 2.1.5 Play flow
+### 2.1.4 Play flow
 For the player the game flows as follows: after loading screen tracking shot moves to the game set up.
 ## 2.2 Mechanics 
 ### 2.2.1 Physics
@@ -30,9 +30,9 @@ Player is looking at the game field from above and can change the view by moving
 In-game objects, such as gifts given by the animals, can be picked up by simply touch- ing them. Animals are moved by the AI, and other elements in game are not movable.
 ### 2.2.4 Actions
 The player can take care of the animals by touching them on the screen. Items given by the animals can be picked up in the same way. Game view can be changed by a controller element shown in the screen, that contains buttons for moving the camera and zooming in and out.
-### 2.2.6 Economy
+### 2.2.5 Economy
 Player receives resources (stars) by taking care of the animals in the game. These resources can be used to possibly unlock new animals and decorations to the game world. Re- sources may also be things which increase happiness in the animals when given to them, e.g. a animal gets cuddles from the player, the animal drops a blanket and the player can give this blanket to the animal hence additionally increasing the animals happiness. See also part 2.5 “Cheats and easter eggs”.
-### 2.2.7 Screen flow
+### 2.2.6 Screen flow
 When the game is started, it goes through a loading/settings screen that allows the player or an assistant to set a play time limit and the player ID. Loading screen also contains a play button, that takes the player to the game view. Gameplay happens in one screen that contains the game field.
 ## 2.3 Game options
 There is an option to limit the playing time before starting a new game session.

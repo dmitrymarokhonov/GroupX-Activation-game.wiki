@@ -118,7 +118,9 @@ Calendar invites have been sent out to all parties for end of sprint meetings. T
 Start of programming. Two prototypes of the play world were made. First prototype was of a world where you move through scrolling on the X-axis. The second prototype was of a rotating world. After the prototypes were demonstrated to the team, the team decided to start production on the rotating world. 
 The team has begun production on the animals, health bar and gift dropping.
 ## 5.4 Sprint 3
-Decisions on what type of island and how to count resources have been made. The development of the game mechanics is in full bloom. Happiness bars, resources and feedback for the user is being improved upon and a prototype for a shop or market where the player can use said resources is being developed. 
+Decisions on what type of island and how to count resources have been made. The development of the game mechanics is in full bloom. Happiness bars, resources and feedback for the user is being improved upon and a prototype for a shop or market where the player can use said resources is being developed.
+## 5.5 Sprint 4
+Test cases are being written and tested. Camera controls and functionality are being finalized to work as intended.   
 # 6 Requirements
 Main goal is to produce an activating game aimed at children and youth suffering from anxiety. Activation will happen through having to move in order to play the game, ie. move from one side of the room/screen to the other. We aim to produce a calm gaming experience with a soothing atmosphere where the player can practice mindfulness skills in a safe environment.  
  

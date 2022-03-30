@@ -18,7 +18,7 @@ The customer will be able to test features when they are ready for testing. Firs
 As of yet no automatic tests exist.
 # 3 Testing process
 The development team has decided that every member will write tests to their own code whenever appropriate. When the developer has committed their code the rest of the team will check the feature and give feedback for it.
-## 3.1 Generalapproach
+## 3.1 General approach
 The development team has decided that every member tests their own code in what- ever way they see fit. When the developer has committed their code the rest of the team will also check the feature and give feedback.
 ## 3.2 Definition of done and goals
 1. Did you write the feature? Did you compare the functionality to the use case/user story? Does it do what the use case/user story needs it to do?
@@ -35,21 +35,21 @@ Last possible date for testing is QA-week. All other testing is done during deve
 ## 3.5 Test documentation
 Test cases can be found in section 4 of this document. In addition, the project manager will write a test report.
 # 4 Test cases 
-## 4.1 Unittesting
+## 4.1 Unit testing
 The developer who is developing said feature does initial testing on said feature. After this the feature is shared to the development team and additional testing and feedback is given on said feature.
 Since the developed product is a game unit testing as such is not possible (as men- tioned in section 1.3).
-## 4.2 Integrationtesting
+## 4.2 Integration testing
 When a stand alone feature is tested and accepted by the development team and cus- tomer, it will be integrated to the main branch. After this the entity will be tested and checked for bugs.
-## 4.3 Systemtesting
+## 4.3 System testing
 As this project doesn’t have access to actual end users the development team tests the program alongside the customer. The development team also has access to surrogate end-users, who might be used for testing at a later stage.
-## 4.4 Specialtesting
+## 4.4 Special testing
 If the team decides to use surrogate end users we will need to schedule and plan tests and tasks for these testers.
 ## 4.5 Acceptancetesting
 The customer will perform the last tests and accept or reject them.
 ## 5 Adopted Tools
-## 5.1 Unitytestenvironment
+## 5.1 Unity test environment
 The initial environment used for testing is Unity’s own testing environment.
-## 5.2 Physicaltestingenvironment
+## 5.2 Physical testing environment
 The customer has promised to provide a touch screen TV for testing purposes, which can be accessed at the Tampere University.
 
 

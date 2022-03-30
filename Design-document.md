@@ -58,7 +58,7 @@ The world is a rotating world with animals roaming free.
 ## 5.2 Control system
 The controls are based on a touch screen. The player touches the screen with e.g. a finger. The player can zoom in and out, and also rotate the world.
 ## 5.3 Audio, music and sound effects
-Calming music or nature sounds.
+Calming music or nature sounds. A member of the development team has composed a piece of music, which plays in the background.
 ## 5.4 Help system
 No major help systems is required. The player will be guided in the beginning.
 # 6 Artificial intelligence 
@@ -71,8 +71,8 @@ Animals are controlled by an AI, that keeps them inside the playing area and tak
 Touch screen TV
 ## 7.2 Development HW and SW, including Game Engine
 Development hardware are the developers computers and testing on an actual touch screen TV. Development software is Unity.
-##7.3 Network requirements 8 Game art
-Free asset sets from Unity asset shop are used as the game art. In addition, some tex- tures from Unity asset shop are used as ground and skybox textures.
+## 8 Game art
+Asset sets from Unity asset shop are used as the game art. In addition, some textures from Unity asset shop are used as ground and skybox textures.
 
 
 Below you'll find our updated design document in PDF format.

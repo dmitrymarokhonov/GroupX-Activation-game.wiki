@@ -9,7 +9,8 @@ The purpose of Test Documentation is to make clear what have been tested, when, 
 * Gameplay overview: A 3D world where player takes care of animals in order to get pos- itive feedback form said animals.
 ## 1.3 Project constraints related to testing
 The project will not have any end user testing. Comprehensive unit testing in game de- velopment is difficult due to most games having a global state. That means that in some cases it is not possible to isolate sensible parts of the game for unit tests.
-## 1.4 Definitions, abbreviations and acronyms 2 Quality Assurance Process
+## 1.4 Definitions, abbreviations and acronyms 
+## 2 Quality Assurance Process
 ## 2.1 Manual Quality Assurance Process
 The development team will write tests as they complete features for the project. GitHub’s version control is in use. Team uses pull requests.
 The customer will be able to test features when they are ready for testing. First stand alone versions of said features are sent to the customer. When the features have been integrated into the main version the customer will gain access to said version.

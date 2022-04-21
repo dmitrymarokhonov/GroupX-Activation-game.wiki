@@ -59,3 +59,12 @@ Below you'll find the documentation for our test plan in PDF format.
 
 [Relanima_Test_Plan_v1.pdf](https://github.com/dmitrymarokhonov/GroupX-Activation-game/files/8314246/Relanima_Test_Plan_v1.pdf)
 
+# Usability tests
+[UsabilityTestPlan.pdf](https://github.com/dmitrymarokhonov/GroupX-Activation-game/files/8530490/UsabilityTestPlan.pdf)
+[Usability_test_form.pdf](https://github.com/dmitrymarokhonov/GroupX-Activation-game/files/8530501/Usability_test_form.pdf)
+
+
+# Functional tests
+[Functional_tests.pdf](https://github.com/dmitrymarokhonov/GroupX-Activation-game/files/8530494/Functional_tests.pdf)
+
+

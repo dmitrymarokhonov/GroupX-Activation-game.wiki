@@ -28,7 +28,7 @@ You can move around the island by clicking camera movement buttons in screen bot
 * Move camera right - <img width="50" alt="image" src="https://user-images.githubusercontent.com/19345473/164958671-f2d345a3-0082-47ae-9b52-2e06740878e8.png">
 * Automatic island spinning horizontally - <img width="141" alt="image" src="https://user-images.githubusercontent.com/19345473/164958796-c3afa53e-9555-4250-b72e-71366e37256a.png">
 
-Clicking the animal will show the progress bar, which indicates current happiness level of animal. Tapping (clicking) the animal will increase happiness level. When happiness level will reach the end of the progress bas new stars will be generated. 
+Clicking the animal will show the progress bar, which indicates current happiness level of animal. Tapping (clicking) the animal will increase happiness level. When happiness level will reach the end of the progress bar, new stars will be generated. 
 
 <img width="344" alt="image" src="https://user-images.githubusercontent.com/19345473/164959110-33aadafa-32f0-405c-901e-09e71bdfe251.png">
 <img width="532" alt="image" src="https://user-images.githubusercontent.com/19345473/164959114-879ce2f6-d6e9-47a1-874a-0172dee35fff.png">
@@ -41,8 +41,9 @@ When player has earned enough stars (>5) new animals can be unlocked from the An
 Annimal Shop can be opened with "Cart" button on bottom-left part on game screen - 
 <img width="40" alt="image" src="https://user-images.githubusercontent.com/19345473/164959503-ae482ee8-8398-475d-a9ae-721e1ff7228e.png">
 
-New animal will require certain amount of starts to unlock it e.g. Deer - 5 stars, Panda - 10 stars
+New animal will require certain amount of starts to unlock it e.g. Deer - 5 stars, Panda - 10 stars.
 <img width="1100" alt="image" src="https://user-images.githubusercontent.com/19345473/164959590-ec8eb771-4e61-4aa3-91ee-88c4d8a68878.png">
+
 
 
 

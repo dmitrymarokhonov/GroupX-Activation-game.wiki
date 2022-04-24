@@ -44,6 +44,13 @@ Annimal Shop can be opened with "Cart" button on bottom-left part on game screen
 New animal will require certain amount of starts to unlock it e.g. Deer - 5 stars, Panda - 10 stars.
 <img width="1100" alt="image" src="https://user-images.githubusercontent.com/19345473/164959590-ec8eb771-4e61-4aa3-91ee-88c4d8a68878.png">
 
+# Game saving/quitting/logging out
+
+Player can quit or log out the game in Close Menu which can be accessed by clicking "Valikko" button: <img width="40" alt="image" src="https://user-images.githubusercontent.com/19345473/164960373-5a5fbb82-d711-4ee7-885e-d26a16e697ee.png">
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/19345473/164960419-5adefa04-7d01-4728-8eaf-d0bc2702c342.png">
+
+Game progress will be saved automatically. So unlocked animals and collected stars will be loaded from game memory at next game load for same player. 
 
 
 

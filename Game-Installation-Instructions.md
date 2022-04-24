@@ -18,5 +18,11 @@ Installation steps:
 
 ![image](https://user-images.githubusercontent.com/19345473/164957065-bb76ac48-5110-48ab-84c7-0aa952f4bb4d.png)
 
+7. Application should start after all listed steps are done
+
+<img width="880" alt="image" src="https://user-images.githubusercontent.com/19345473/164957186-b77c80b7-555f-4181-be2c-577d14d39b36.png">
+
+
+
 
   

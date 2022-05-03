@@ -57,6 +57,11 @@ The customer has promised to provide a touch screen TV for testing purposes, whi
 ## Test plan
 Below you'll find the documentation for our test plan in PDF format.
 
+Final version
+[G02_Test_report_final.pdf](https://github.com/dmitrymarokhonov/GroupX-Activation-game/files/8608412/G02_Test_report_final.pdf)
+
+
+V1
 [Relanima_Test_Plan_v1.pdf](https://github.com/dmitrymarokhonov/GroupX-Activation-game/files/8314246/Relanima_Test_Plan_v1.pdf)
 
 ## Usability tests

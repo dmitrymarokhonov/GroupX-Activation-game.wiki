@@ -25,4 +25,9 @@ Installation steps:
 
 
 
+# Windows standalone installation 
+
+(coming soon)
+
+
   

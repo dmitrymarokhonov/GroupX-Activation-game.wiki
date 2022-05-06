@@ -27,7 +27,15 @@ Installation steps:
 
 # Windows standalone installation 
 
-(coming soon)
+1. Download Relanima_UI_WIN.zip file from project repository
 
+2. Unzip the file and choose the destination folder for the unzipped files
 
-  
+<img width="313" alt="image" src="https://user-images.githubusercontent.com/63341852/167045349-2044c20f-4c21-4256-af86-a006ae54af87.png">
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/63341852/167045430-cd3c939f-6f5e-404e-b0f4-82f2c0731ddc.png">
+
+3. Select Relanima application file in the folder to run the game
+
+<img width="548" alt="image" src="https://user-images.githubusercontent.com/63341852/167045638-11482a6f-a42b-4734-83fc-5631ca780fbf.png">
+

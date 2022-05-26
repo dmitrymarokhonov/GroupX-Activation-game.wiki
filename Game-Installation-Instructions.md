@@ -53,4 +53,4 @@ You can run the WebGL version of Relanima with Docker on your own computer or in
 
 4. To stop the Docker container type `docker stop relanima`.
 
-If you are interested in deploying the app to cloud you should check out some tutorials [Heroku](https://devcenter.heroku.com/categories/deploying-with-docker) [Azure](https://docs.microsoft.com/en-us/azure/app-service/tutorial-custom-container?pivots=container-linux) [AWS](https://www.mobilise.cloud/deploy-docker-container-to-aws/).
+If you are interested in deploying the app to the cloud you should check out some tutorials [Heroku](https://devcenter.heroku.com/categories/deploying-with-docker) [Azure](https://docs.microsoft.com/en-us/azure/app-service/tutorial-custom-container?pivots=container-linux) [AWS](https://www.mobilise.cloud/deploy-docker-container-to-aws/).

@@ -49,4 +49,11 @@ You can run the WebGL version of Relanima with Docker on your own computer or in
 
 2. Open a command line interface and type `docker pull relanima/relanima:latest` to download the Relanima Docker image from Docker Hub repository
 
+3. Type `docker run --name relanima -d -p 3000:3000 relanima/relanima` to create a Docker container named relanima and run it in detached mode using port 3000.  If you are using your own computer open your browser and type `localhost:3000` to open the game. If you want to run the container in a cloud service you need to use different port mapping because http uses port 80 and https uses port 443. So if you want to use http change the port mapping to `-p 80:3000`.
+
+4. To stop the Docker container type `docker stop relanima`
+
+
+
+
 

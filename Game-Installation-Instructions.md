@@ -41,3 +41,9 @@ Installation steps:
 
 <img width="548" alt="image" src="https://user-images.githubusercontent.com/63341852/167045638-11482a6f-a42b-4734-83fc-5631ca780fbf.png">
 
+# Docker (WebGL) installation
+
+You can run the WebGL version of Relanima with Docker on your own computer or in a cloud service of your choice.
+
+1. [Install Docker](https://docs.docker.com/get-docker/) if you don't have it already. Docker is it is available for Linux, Mac and Windows operating systems. 
+

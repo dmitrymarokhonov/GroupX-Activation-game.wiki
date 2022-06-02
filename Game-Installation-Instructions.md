@@ -43,7 +43,7 @@ Installation steps:
 
 # Docker (WebGL) installation
 
-Relanima is also available as a Docker image. Docker is a software platform which allows code to be executed in a virtualized environment. You can run the WebGL version of Relanima with Docker on your own computer or in a cloud service of your choice. If you want to learn more about Docker check out these links. [Docker](https://www.docker.com/), [Wikipedia](https://en.wikipedia.org/wiki/Docker_(software)), [AWS](https://aws.amazon.com/docker/)
+Relanima is also available as a Docker image. Docker is a software platform which allows code to be executed in a virtualized environment. You can run the WebGL version of Relanima with Docker on your own computer or in a cloud service of your choice. If you want to learn more about Docker check out these links: [Docker](https://www.docker.com/), [Wikipedia](https://en.wikipedia.org/wiki/Docker_(software)), [AWS](https://aws.amazon.com/docker/)
 
 1. [Install Docker](https://docs.docker.com/get-docker/) if you don't have it already. Docker is available for Linux, Mac and Windows operating systems. 
 

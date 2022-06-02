@@ -49,7 +49,7 @@ Relanima is also available as a Docker image. Docker is a software platform whic
 
 2. Open a command line interface and type `docker pull relanima/relanima:latest` to download the Relanima Docker image from Docker Hub repository.
 
-3. Type `docker run --name relanima -d -p 3000:3000 relanima/relanima` to create a Docker container named relanima and run it in a detached mode using port 3000.  If you are running the application on your own computer you can access the game by opening your browser and typing `localhost:3000`. If you want to run the container in a cloud service you need to use different port mapping because HTTP uses port 80 and HTTPS uses port 443. So if you want to use HTTP use `-p 80:3000` or if you want to use HTTPS use `-p 443:3000`.
+3. Type `docker run --name relanima -d -p 3000:3000 relanima/relanima` to create a Docker container named relanima and run it in a detached mode using port 3000.  In detached mode Docker container runs in the background of your command line interface. If you are running the application on your own computer you can access the game by opening your browser and typing `localhost:3000`. If you want to run the container in a cloud service and you want to connect to it over the Internet, you will need to use an HTTP or HTTPS port to open the connection to your container (HTTP uses port 80 and HTTPS uses port 443). So if you want to use HTTP use `-p 80:3000` or if you want to use HTTPS use `-p 443:3000` when running your container.
 
 4. To stop the Docker container type `docker stop relanima`.
 
